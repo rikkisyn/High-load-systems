@@ -1,0 +1,541 @@
+--------------------------------------------------------------------------------
+Command:            reports/task3.after
+Massif arguments:   --time-unit=B --detailed-freq=5 --massif-out-file=reports/massif.task3.after
+ms_print arguments: reports/massif.task3.after
+--------------------------------------------------------------------------------
+
+
+    MB
+1.079^                                                         :              
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@:         :@:::@::      @:::@:::@::@:::     :::@::@:::    :::@:::@::
+     |#::@::@:::::@::@:::@::@:::::@:::@:::@::@::::@::@:::@::@:::@::@:::@:::@::
+   0 +----------------------------------------------------------------------->MB
+     0                                                                   997.2
+
+Number of snapshots: 91
+ Detailed snapshots: [1 (peak), 4, 7, 12, 15, 20, 24, 30, 35, 40, 45, 51, 56, 61, 66, 71, 76, 81, 86]
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1      1,122,536        1,122,536        1,122,472            64            0
+99.99% (1,122,472B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.41% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.41% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.57% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.57% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.57% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.57% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.57% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.01% (160B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  2     17,900,776        1,123,176        1,122,920           256            0
+  3     30,484,840        1,123,800        1,123,384           416            0
+  4     51,457,560        1,124,520        1,123,888           632            0
+99.94% (1,123,888B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.25% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.25% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.56% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.56% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.56% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.56% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.56% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.14% (1,576B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  5     61,944,528        1,125,488        1,124,696           792            0
+  6     75,577,072           77,136           76,216           920            0
+  7     92,355,312           77,776           76,664         1,112            0
+98.57% (76,664B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->94.80% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->94.80% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->94.80% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->94.80% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->94.80% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->01.81% (1,408B) 0x1098A5: allocate (new_allocator.h:151)
+| ->01.81% (1,408B) 0x1098A5: allocate (allocator.h:198)
+|   ->01.81% (1,408B) 0x1098A5: allocate (alloc_traits.h:482)
+|     ->01.81% (1,408B) 0x1098A5: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->01.81% (1,408B) 0x1098A5: _Scoped_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable.h:307)
+|         ->01.81% (1,408B) 0x1098A5: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:818)
+|           ->01.81% (1,408B) 0x109AE3: operator[] (unordered_map.h:987)
+|             ->01.81% (1,408B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|               ->01.81% (1,408B) 0x109299: main (task3.cpp:42)
+|                 
+->01.36% (1,056B) 0x109AB5: __shared_count<RasterTile*> (shared_ptr_base.h:917)
+| ->01.36% (1,056B) 0x109AB5: __shared_count<RasterTile*> (shared_ptr_base.h:928)
+|   ->01.36% (1,056B) 0x109AB5: __shared_ptr<RasterTile> (shared_ptr_base.h:1469)
+|     ->01.36% (1,056B) 0x109AB5: shared_ptr<RasterTile> (shared_ptr.h:214)
+|       ->01.36% (1,056B) 0x109AB5: TileCache::acquire_tile(int) (task3.cpp:25)
+|         ->01.36% (1,056B) 0x109299: main (task3.cpp:42)
+|           
+->00.61% (472B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  8    109,133,552           78,416           77,112         1,304            0
+  9    125,913,312           79,600           78,104         1,496            0
+ 10    142,691,552           80,240           78,552         1,688            0
+ 11    159,469,792           80,880           79,000         1,880            0
+ 12    176,248,032           81,520           79,448         2,072            0
+97.46% (79,448B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->90.44% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->90.44% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->90.44% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->90.44% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->90.44% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->03.30% (2,688B) 0x1098A5: allocate (new_allocator.h:151)
+| ->03.30% (2,688B) 0x1098A5: allocate (allocator.h:198)
+|   ->03.30% (2,688B) 0x1098A5: allocate (alloc_traits.h:482)
+|     ->03.30% (2,688B) 0x1098A5: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->03.30% (2,688B) 0x1098A5: _Scoped_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable.h:307)
+|         ->03.30% (2,688B) 0x1098A5: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:818)
+|           ->03.30% (2,688B) 0x109AE3: operator[] (unordered_map.h:987)
+|             ->03.30% (2,688B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|               ->03.30% (2,688B) 0x109299: main (task3.cpp:42)
+|                 
+->02.47% (2,016B) 0x109AB5: __shared_count<RasterTile*> (shared_ptr_base.h:917)
+| ->02.47% (2,016B) 0x109AB5: __shared_count<RasterTile*> (shared_ptr_base.h:928)
+|   ->02.47% (2,016B) 0x109AB5: __shared_ptr<RasterTile> (shared_ptr_base.h:1469)
+|     ->02.47% (2,016B) 0x109AB5: shared_ptr<RasterTile> (shared_ptr.h:214)
+|       ->02.47% (2,016B) 0x109AB5: TileCache::acquire_tile(int) (task3.cpp:25)
+|         ->02.47% (2,016B) 0x109299: main (task3.cpp:42)
+|           
+->01.25% (1,016B) 0x1096CE: allocate (new_allocator.h:151)
+| ->01.25% (1,016B) 0x1096CE: allocate (allocator.h:198)
+|   ->01.25% (1,016B) 0x1096CE: allocate (alloc_traits.h:482)
+|     ->01.25% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.25% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.25% (1,016B) 0x1096CE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.25% (1,016B) 0x1096CE: std::_Hashtable<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.25% (1,016B) 0x109923: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.25% (1,016B) 0x109923: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:825)
+|                 ->01.25% (1,016B) 0x109AE3: operator[] (unordered_map.h:987)
+|                   ->01.25% (1,016B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|                     ->01.25% (1,016B) 0x109299: main (task3.cpp:42)
+|                       
+->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 13    193,026,272           82,160           79,896         2,264            0
+ 14    210,861,064        1,123,448        1,123,384            64            0
+ 15    223,444,744        1,123,928        1,123,720           208            0
+99.98% (1,123,720B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.30% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.30% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.56% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.56% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.56% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.56% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.56% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.13% (1,408B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 16    236,028,424        1,124,408        1,124,056           352            0
+ 17    248,612,104        1,124,888        1,124,392           496            0
+ 18    261,195,784        1,125,368        1,124,728           640            0
+ 19    273,779,464        1,125,848        1,125,064           784            0
+ 20    286,363,144        1,126,328        1,125,400           928            0
+99.92% (1,125,400B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.10% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.10% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.55% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.55% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.27% (3,088B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 21    298,946,824        1,126,808        1,125,736         1,072            0
+ 22    311,530,504        1,127,288        1,126,072         1,216            0
+ 23    320,968,320           79,104           77,768         1,336            0
+ 24    333,552,000           79,584           78,104         1,480            0
+98.14% (78,104B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->92.64% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->92.64% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->92.64% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->92.64% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->92.64% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->02.41% (1,920B) 0x1098A5: allocate (new_allocator.h:151)
+| ->02.41% (1,920B) 0x1098A5: allocate (allocator.h:198)
+|   ->02.41% (1,920B) 0x1098A5: allocate (alloc_traits.h:482)
+|     ->02.41% (1,920B) 0x1098A5: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->02.41% (1,920B) 0x1098A5: _Scoped_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable.h:307)
+|         ->02.41% (1,920B) 0x1098A5: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:818)
+|           ->02.41% (1,920B) 0x109AE3: operator[] (unordered_map.h:987)
+|             ->02.41% (1,920B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|               ->02.41% (1,920B) 0x109299: main (task3.cpp:42)
+|                 
+->01.81% (1,440B) 0x109AB5: __shared_count<RasterTile*> (shared_ptr_base.h:917)
+| ->01.81% (1,440B) 0x109AB5: __shared_count<RasterTile*> (shared_ptr_base.h:928)
+|   ->01.81% (1,440B) 0x109AB5: __shared_ptr<RasterTile> (shared_ptr_base.h:1469)
+|     ->01.81% (1,440B) 0x109AB5: shared_ptr<RasterTile> (shared_ptr.h:214)
+|       ->01.81% (1,440B) 0x109AB5: TileCache::acquire_tile(int) (task3.cpp:25)
+|         ->01.81% (1,440B) 0x109299: main (task3.cpp:42)
+|           
+->01.28% (1,016B) 0x1096CE: allocate (new_allocator.h:151)
+| ->01.28% (1,016B) 0x1096CE: allocate (allocator.h:198)
+|   ->01.28% (1,016B) 0x1096CE: allocate (alloc_traits.h:482)
+|     ->01.28% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.28% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.28% (1,016B) 0x1096CE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.28% (1,016B) 0x1096CE: std::_Hashtable<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.28% (1,016B) 0x109923: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.28% (1,016B) 0x109923: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:825)
+|                 ->01.28% (1,016B) 0x109AE3: operator[] (unordered_map.h:987)
+|                   ->01.28% (1,016B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|                     ->01.28% (1,016B) 0x109299: main (task3.cpp:42)
+|                       
+->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 25    346,135,680           80,064           78,440         1,624            0
+ 26    358,719,360           80,544           78,776         1,768            0
+ 27    379,692,160           81,344           79,336         2,008            0
+ 28    390,178,560           81,744           79,616         2,128            0
+ 29    400,664,960           82,144           79,896         2,248            0
+ 30    420,597,096        1,123,448        1,123,384            64            0
+99.99% (1,123,384B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.34% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.34% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.56% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.56% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.56% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.56% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.56% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.10% (1,072B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 31    431,083,496        1,123,848        1,123,664           184            0
+ 32    441,569,896        1,124,248        1,123,944           304            0
+ 33    452,056,296        1,124,648        1,124,224           424            0
+ 34    462,542,696        1,125,048        1,124,504           544            0
+ 35    473,029,096        1,125,448        1,124,784           664            0
+99.94% (1,124,784B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.17% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.17% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.55% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.55% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.55% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.55% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.55% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.22% (2,472B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 36    483,515,496        1,125,848        1,125,064           784            0
+ 37    494,001,912        1,126,264        1,125,344           920            0
+ 38    504,488,312        1,126,664        1,125,624         1,040            0
+ 39    514,974,712        1,127,064        1,125,904         1,160            0
+ 40    525,461,112        1,127,464        1,126,184         1,280            0
+99.89% (1,126,184B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->93.00% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->93.00% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.54% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.54% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.54% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.54% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.54% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.34% (3,872B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 41    535,947,512        1,127,864        1,126,464         1,400            0
+ 42    546,433,912        1,128,264        1,126,744         1,520            0
+ 43    556,920,312        1,128,664        1,127,024         1,640            0
+ 44    567,406,712        1,129,064        1,127,304         1,760            0
+ 45    577,893,112        1,129,464        1,127,584         1,880            0
+99.83% (1,127,584B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->92.84% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->92.84% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.53% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.53% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.53% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.53% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.53% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.47% (5,272B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 46    588,379,512        1,129,864        1,127,864         2,000            0
+ 47    598,865,912        1,130,264        1,128,144         2,120            0
+ 48    609,352,312        1,130,664        1,128,424         2,240            0
+ 49    619,838,712        1,131,064        1,128,704         2,360            0
+ 50    629,284,528           74,848           74,800            48            0
+ 51    639,770,928           75,248           75,080           168            0
+99.78% (75,080B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.98% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->97.98% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->97.98% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->97.98% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->97.98% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->01.35% (1,016B) 0x1096CE: allocate (new_allocator.h:151)
+| ->01.35% (1,016B) 0x1096CE: allocate (allocator.h:198)
+|   ->01.35% (1,016B) 0x1096CE: allocate (alloc_traits.h:482)
+|     ->01.35% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.35% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.35% (1,016B) 0x1096CE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.35% (1,016B) 0x1096CE: std::_Hashtable<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.35% (1,016B) 0x109923: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.35% (1,016B) 0x109923: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:825)
+|                 ->01.35% (1,016B) 0x109AE3: operator[] (unordered_map.h:987)
+|                   ->01.35% (1,016B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|                     ->01.35% (1,016B) 0x109299: main (task3.cpp:42)
+|                       
+->00.45% (336B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 52    650,257,328           75,648           75,360           288            0
+ 53    660,743,728           76,048           75,640           408            0
+ 54    671,230,128           76,448           75,920           528            0
+ 55    681,716,528           76,848           76,200           648            0
+ 56    692,202,928           77,248           76,480           768            0
+99.01% (76,480B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->95.44% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->95.44% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->95.44% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->95.44% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->95.44% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->01.32% (1,016B) 0x1096CE: allocate (new_allocator.h:151)
+| ->01.32% (1,016B) 0x1096CE: allocate (allocator.h:198)
+|   ->01.32% (1,016B) 0x1096CE: allocate (alloc_traits.h:482)
+|     ->01.32% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.32% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.32% (1,016B) 0x1096CE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.32% (1,016B) 0x1096CE: std::_Hashtable<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.32% (1,016B) 0x109923: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.32% (1,016B) 0x109923: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:825)
+|                 ->01.32% (1,016B) 0x109AE3: operator[] (unordered_map.h:987)
+|                   ->01.32% (1,016B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|                     ->01.32% (1,016B) 0x109299: main (task3.cpp:42)
+|                       
+->01.28% (992B) 0x1098A5: allocate (new_allocator.h:151)
+| ->01.28% (992B) 0x1098A5: allocate (allocator.h:198)
+|   ->01.28% (992B) 0x1098A5: allocate (alloc_traits.h:482)
+|     ->01.28% (992B) 0x1098A5: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->01.28% (992B) 0x1098A5: _Scoped_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable.h:307)
+|         ->01.28% (992B) 0x1098A5: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:818)
+|           ->01.28% (992B) 0x109AE3: operator[] (unordered_map.h:987)
+|             ->01.28% (992B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|               ->01.28% (992B) 0x109299: main (task3.cpp:42)
+|                 
+->00.96% (744B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 57    701,640,744        1,126,264        1,125,344           920            0
+ 58    712,127,064        1,126,584        1,125,568         1,016            0
+ 59    722,613,464        1,126,984        1,125,848         1,136            0
+ 60    733,099,864        1,127,384        1,126,128         1,256            0
+ 61    743,586,264        1,127,784        1,126,408         1,376            0
+99.88% (1,126,408B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->92.98% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->92.98% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.54% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.54% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.54% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.54% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.54% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.36% (4,096B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 62    754,072,664        1,128,184        1,126,688         1,496            0
+ 63    764,559,064        1,128,584        1,126,968         1,616            0
+ 64    775,045,464        1,128,984        1,127,248         1,736            0
+ 65    785,531,864        1,129,384        1,127,528         1,856            0
+ 66    796,018,264        1,129,784        1,127,808         1,976            0
+99.83% (1,127,808B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->92.81% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->92.81% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.53% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.53% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.53% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.53% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.53% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.49% (5,496B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 67    806,504,664        1,130,184        1,128,088         2,096            0
+ 68    816,991,064        1,130,584        1,128,368         2,216            0
+ 69    827,477,464        1,130,984        1,128,648         2,336            0
+ 70    837,963,864        1,131,384        1,128,928         2,456            0
+ 71    847,409,680           75,168           75,024           144            0
+99.81% (75,024B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->98.08% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->98.08% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->98.08% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->98.08% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->98.08% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->01.35% (1,016B) 0x1096CE: allocate (new_allocator.h:151)
+| ->01.35% (1,016B) 0x1096CE: allocate (allocator.h:198)
+|   ->01.35% (1,016B) 0x1096CE: allocate (alloc_traits.h:482)
+|     ->01.35% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.35% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.35% (1,016B) 0x1096CE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.35% (1,016B) 0x1096CE: std::_Hashtable<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.35% (1,016B) 0x109923: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.35% (1,016B) 0x109923: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:825)
+|                 ->01.35% (1,016B) 0x109AE3: operator[] (unordered_map.h:987)
+|                   ->01.35% (1,016B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|                     ->01.35% (1,016B) 0x109299: main (task3.cpp:42)
+|                       
+->00.37% (280B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 72    857,896,080           75,568           75,304           264            0
+ 73    868,382,480           75,968           75,584           384            0
+ 74    878,868,880           76,368           75,864           504            0
+ 75    889,355,280           76,768           76,144           624            0
+ 76    899,841,680           77,168           76,424           744            0
+99.04% (76,424B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->95.54% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->95.54% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->95.54% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->95.54% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->95.54% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->01.32% (1,016B) 0x1096CE: allocate (new_allocator.h:151)
+| ->01.32% (1,016B) 0x1096CE: allocate (allocator.h:198)
+|   ->01.32% (1,016B) 0x1096CE: allocate (alloc_traits.h:482)
+|     ->01.32% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.32% (1,016B) 0x1096CE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.32% (1,016B) 0x1096CE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.32% (1,016B) 0x1096CE: std::_Hashtable<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.32% (1,016B) 0x109923: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.32% (1,016B) 0x109923: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:825)
+|                 ->01.32% (1,016B) 0x109AE3: operator[] (unordered_map.h:987)
+|                   ->01.32% (1,016B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|                     ->01.32% (1,016B) 0x109299: main (task3.cpp:42)
+|                       
+->01.24% (960B) 0x1098A5: allocate (new_allocator.h:151)
+| ->01.24% (960B) 0x1098A5: allocate (allocator.h:198)
+|   ->01.24% (960B) 0x1098A5: allocate (alloc_traits.h:482)
+|     ->01.24% (960B) 0x1098A5: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->01.24% (960B) 0x1098A5: _Scoped_node<const std::piecewise_construct_t&, std::tuple<int const&>, std::tuple<> > (hashtable.h:307)
+|         ->01.24% (960B) 0x1098A5: std::__detail::_Map_base<int, std::pair<int const, std::weak_ptr<RasterTile> >, std::allocator<std::pair<int const, std::weak_ptr<RasterTile> > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:818)
+|           ->01.24% (960B) 0x109AE3: operator[] (unordered_map.h:987)
+|             ->01.24% (960B) 0x109AE3: TileCache::acquire_tile(int) (task3.cpp:27)
+|               ->01.24% (960B) 0x109299: main (task3.cpp:42)
+|                 
+->00.93% (720B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 77    909,279,496        1,126,184        1,125,288           896            0
+ 78    919,765,816        1,126,504        1,125,512           992            0
+ 79    930,252,216        1,126,904        1,125,792         1,112            0
+ 80    940,738,616        1,127,304        1,126,072         1,232            0
+ 81    951,225,016        1,127,704        1,126,352         1,352            0
+99.88% (1,126,352B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->92.98% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->92.98% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.54% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.54% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.54% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.54% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.54% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.36% (4,040B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 82    961,711,416        1,128,104        1,126,632         1,472            0
+ 83    972,197,816        1,128,504        1,126,912         1,592            0
+ 84    982,684,216        1,128,904        1,127,192         1,712            0
+ 85    993,170,616        1,129,304        1,127,472         1,832            0
+ 86  1,003,657,016        1,129,704        1,127,752         1,952            0
+99.83% (1,127,752B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->92.82% (1,048,584B) 0x109A99: TileCache::acquire_tile(int) (task3.cpp:25)
+| ->92.82% (1,048,584B) 0x109299: main (task3.cpp:42)
+|   
+->06.53% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->06.53% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->06.53% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->06.53% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->06.53% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.48% (5,440B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 87  1,014,143,416        1,130,104        1,128,032         2,072            0
+ 88  1,024,629,816        1,130,504        1,128,312         2,192            0
+ 89  1,035,116,216        1,130,904        1,128,592         2,312            0
+ 90  1,045,602,616        1,131,304        1,128,872         2,432            0

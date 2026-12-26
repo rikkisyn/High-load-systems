@@ -1,0 +1,568 @@
+--------------------------------------------------------------------------------
+Command:            reports/task1.before
+Massif arguments:   --time-unit=B --detailed-freq=5 --massif-out-file=reports/massif.task1.before
+ms_print arguments: reports/massif.task1.before
+--------------------------------------------------------------------------------
+
+
+    MB
+116.5^                                   ##                                   
+     |                                 @@#                                    
+     |                                :@ # :@@                                
+     |                              @::@ # :@                                 
+     |                             :@::@ # :@ ::                              
+     |                          ::::@::@ # :@ ::@::                           
+     |                         @:: :@::@ # :@ ::@: @                          
+     |                       ::@:: :@::@ # :@ ::@: @:                         
+     |                     ::::@:: :@::@ # :@ ::@: @:@@                       
+     |                    @: ::@:: :@::@ # :@ ::@: @:@ :@                     
+     |                  ::@: ::@:: :@::@ # :@ ::@: @:@ :@::                   
+     |                ::: @: ::@:: :@::@ # :@ ::@: @:@ :@: :                  
+     |              :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: ::::               
+     |            :::@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::              
+     |           :: :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::::            
+     |         @@:: :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::: ::          
+     |        :@ :: :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::: :::         
+     |      :::@ :: :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::: :::::       
+     |    ::: :@ :: :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::: :::: ::     
+     |  ::: : :@ :: :@: : @: ::@:: :@::@ # :@ ::@: @:@ :@: :: ::: :::: :::    
+   0 +----------------------------------------------------------------------->MB
+     0                                                                   240.4
+
+Number of snapshots: 57
+ Detailed snapshots: [7, 11, 14, 18, 22, 25, 26 (peak), 28, 31, 33, 35, 37, 53]
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1      4,597,368        4,556,696        4,322,192       234,504            0
+  2      7,415,800        7,375,128        6,992,547       382,581            0
+  3     11,900,752       11,819,136       11,204,099       615,037            0
+  4     15,622,680       15,541,064       14,730,466       810,598            0
+  5     22,525,760       22,362,240       21,195,360     1,166,880            0
+  6     29,619,392       29,455,872       27,916,256     1,539,616            0
+  7     33,739,288       33,575,768       31,828,272     1,747,496            0
+94.80% (31,828,272B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->41.80% (14,034,256B) 0x1093A0: allocate (new_allocator.h:151)
+| ->41.80% (14,034,256B) 0x1093A0: allocate (allocator.h:198)
+|   ->41.80% (14,034,256B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->41.80% (14,034,256B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->41.80% (14,034,256B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->41.80% (14,034,256B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->41.80% (14,034,256B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->41.80% (14,034,256B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.64% (13,979,648B) 0x109434: allocate (new_allocator.h:151)
+| ->41.64% (13,979,648B) 0x109434: allocate (allocator.h:198)
+|   ->41.64% (13,979,648B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.64% (13,979,648B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.64% (13,979,648B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.64% (13,979,648B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.64% (13,979,648B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.64% (13,979,648B) 0x109434: vector (stl_vector.h:571)
+|               ->41.64% (13,979,648B) 0x109434: main (task1.cpp:32)
+|                 
+->10.39% (3,489,280B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.39% (3,489,280B) 0x109D17: allocate (allocator.h:198)
+|   ->10.39% (3,489,280B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.39% (3,489,280B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.39% (3,489,280B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.39% (3,489,280B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.39% (3,489,280B) 0x109470: push (stl_queue.h:291)
+|             ->10.39% (3,489,280B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.39% (3,489,280B) 0x109470: main (task1.cpp:32)
+|                 
+->00.97% (325,088B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  8     38,765,472       38,438,128       36,430,839     2,007,289            0
+  9     45,274,464       44,947,120       42,597,815     2,349,305            0
+ 10     50,599,824       50,272,480       47,643,359     2,629,121            0
+ 11     53,982,880       53,655,536       50,848,658     2,806,878            0
+94.77% (50,848,658B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.01% (22,542,498B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.01% (22,542,498B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.01% (22,542,498B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.01% (22,542,498B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.01% (22,542,498B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.01% (22,542,498B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.01% (22,542,498B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.01% (22,542,498B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.85% (22,454,528B) 0x109434: allocate (new_allocator.h:151)
+| ->41.85% (22,454,528B) 0x109434: allocate (allocator.h:198)
+|   ->41.85% (22,454,528B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.85% (22,454,528B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.85% (22,454,528B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.85% (22,454,528B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.85% (22,454,528B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.85% (22,454,528B) 0x109434: vector (stl_vector.h:571)
+|               ->41.85% (22,454,528B) 0x109434: main (task1.cpp:32)
+|                 
+->10.45% (5,607,936B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.45% (5,607,936B) 0x109D17: allocate (allocator.h:198)
+|   ->10.45% (5,607,936B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.45% (5,607,936B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.45% (5,607,936B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.45% (5,607,936B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.45% (5,607,936B) 0x109470: push (stl_queue.h:291)
+|             ->10.45% (5,607,936B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.45% (5,607,936B) 0x109470: main (task1.cpp:32)
+|                 
+->00.45% (243,696B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 12     59,058,960       58,731,616       55,658,017     3,073,599            0
+ 13     64,769,488       64,442,144       61,068,482     3,373,662            0
+ 14     70,582,568       69,927,560       66,274,276     3,653,284            0
+94.78% (66,274,276B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->41.96% (29,340,148B) 0x1093A0: allocate (new_allocator.h:151)
+| ->41.96% (29,340,148B) 0x1093A0: allocate (allocator.h:198)
+|   ->41.96% (29,340,148B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->41.96% (29,340,148B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->41.96% (29,340,148B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->41.96% (29,340,148B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->41.96% (29,340,148B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->41.96% (29,340,148B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.79% (29,225,984B) 0x109434: allocate (new_allocator.h:151)
+| ->41.79% (29,225,984B) 0x109434: allocate (allocator.h:198)
+|   ->41.79% (29,225,984B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.79% (29,225,984B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.79% (29,225,984B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.79% (29,225,984B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.79% (29,225,984B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.79% (29,225,984B) 0x109434: vector (stl_vector.h:571)
+|               ->41.79% (29,225,984B) 0x109434: main (task1.cpp:32)
+|                 
+->10.44% (7,300,096B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.44% (7,300,096B) 0x109D17: allocate (allocator.h:198)
+|   ->10.44% (7,300,096B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.44% (7,300,096B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.44% (7,300,096B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.44% (7,300,096B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.44% (7,300,096B) 0x109470: push (stl_queue.h:291)
+|             ->10.44% (7,300,096B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.44% (7,300,096B) 0x109470: main (task1.cpp:32)
+|                 
+->00.58% (408,048B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 15     75,024,200       74,369,192       70,482,529     3,886,663            0
+ 16     81,369,176       80,714,168       76,494,100     4,220,068            0
+ 17     84,455,328       83,800,320       79,418,080     4,382,240            0
+ 18     89,185,496       88,530,488       83,899,703     4,630,785            0
+94.77% (83,899,703B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.01% (37,190,727B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.01% (37,190,727B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.01% (37,190,727B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.01% (37,190,727B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.01% (37,190,727B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.01% (37,190,727B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.01% (37,190,727B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.01% (37,190,727B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.85% (37,046,016B) 0x109434: allocate (new_allocator.h:151)
+| ->41.85% (37,046,016B) 0x109434: allocate (allocator.h:198)
+|   ->41.85% (37,046,016B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.85% (37,046,016B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.85% (37,046,016B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.85% (37,046,016B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.85% (37,046,016B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.85% (37,046,016B) 0x109434: vector (stl_vector.h:571)
+|               ->41.85% (37,046,016B) 0x109434: main (task1.cpp:32)
+|                 
+->10.45% (9,254,912B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.45% (9,254,912B) 0x109D17: allocate (allocator.h:198)
+|   ->10.45% (9,254,912B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.45% (9,254,912B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.45% (9,254,912B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.45% (9,254,912B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.45% (9,254,912B) 0x109470: push (stl_queue.h:291)
+|             ->10.45% (9,254,912B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.45% (9,254,912B) 0x109470: main (task1.cpp:32)
+|                 
+->00.46% (408,048B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 19     93,915,944       93,260,936       88,381,583     4,879,353            0
+ 20     97,463,568       96,808,560       91,742,800     5,065,760            0
+ 21    102,193,736      101,538,728       96,224,423     5,314,305            0
+ 22    106,924,184      106,269,176      100,706,303     5,562,873            0
+94.77% (100,706,303B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.04% (44,676,623B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.04% (44,676,623B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.04% (44,676,623B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.04% (44,676,623B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.04% (44,676,623B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.04% (44,676,623B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.04% (44,676,623B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.04% (44,676,623B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.88% (44,502,528B) 0x109434: allocate (new_allocator.h:151)
+| ->41.88% (44,502,528B) 0x109434: allocate (allocator.h:198)
+|   ->41.88% (44,502,528B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.88% (44,502,528B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.88% (44,502,528B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.88% (44,502,528B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.88% (44,502,528B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.88% (44,502,528B) 0x109434: vector (stl_vector.h:571)
+|               ->41.88% (44,502,528B) 0x109434: main (task1.cpp:32)
+|                 
+->10.46% (11,119,104B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.46% (11,119,104B) 0x109D17: allocate (allocator.h:198)
+|   ->10.46% (11,119,104B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.46% (11,119,104B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.46% (11,119,104B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.46% (11,119,104B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.46% (11,119,104B) 0x109470: push (stl_queue.h:291)
+|             ->10.46% (11,119,104B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.46% (11,119,104B) 0x109470: main (task1.cpp:32)
+|                 
+->00.38% (408,048B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 23    110,471,808      109,816,800      104,067,520     5,749,280            0
+ 24    115,201,976      114,546,968      108,549,143     5,997,825            0
+ 25    118,749,856      118,094,848      111,910,616     6,184,232            0
+94.76% (111,910,616B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.06% (49,666,792B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.06% (49,666,792B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.06% (49,666,792B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.06% (49,666,792B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.06% (49,666,792B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.06% (49,666,792B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.06% (49,666,792B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.06% (49,666,792B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.89% (49,473,536B) 0x109434: allocate (new_allocator.h:151)
+| ->41.89% (49,473,536B) 0x109434: allocate (allocator.h:198)
+|   ->41.89% (49,473,536B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.89% (49,473,536B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.89% (49,473,536B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.89% (49,473,536B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.89% (49,473,536B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.89% (49,473,536B) 0x109434: vector (stl_vector.h:571)
+|               ->41.89% (49,473,536B) 0x109434: main (task1.cpp:32)
+|                 
+->10.47% (12,362,240B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.47% (12,362,240B) 0x109D17: allocate (allocator.h:198)
+|   ->10.47% (12,362,240B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.47% (12,362,240B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.47% (12,362,240B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.47% (12,362,240B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.47% (12,362,240B) 0x109470: push (stl_queue.h:291)
+|             ->10.47% (12,362,240B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.47% (12,362,240B) 0x109470: main (task1.cpp:32)
+|                 
+->00.35% (408,048B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 26    122,856,952      122,201,944      115,801,904     6,400,040            0
+94.76% (115,801,904B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.06% (51,400,000B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.06% (51,400,000B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.06% (51,400,000B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.06% (51,400,000B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.06% (51,400,000B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.06% (51,400,000B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.06% (51,400,000B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.06% (51,400,000B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.90% (51,200,000B) 0x109434: allocate (new_allocator.h:151)
+| ->41.90% (51,200,000B) 0x109434: allocate (allocator.h:198)
+|   ->41.90% (51,200,000B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.90% (51,200,000B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.90% (51,200,000B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.90% (51,200,000B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.90% (51,200,000B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.90% (51,200,000B) 0x109434: vector (stl_vector.h:571)
+|               ->41.90% (51,200,000B) 0x109434: main (task1.cpp:32)
+|                 
+->10.47% (12,793,856B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.47% (12,793,856B) 0x109D17: allocate (allocator.h:198)
+|   ->10.47% (12,793,856B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.47% (12,793,856B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.47% (12,793,856B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.47% (12,793,856B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.47% (12,793,856B) 0x109470: push (stl_queue.h:291)
+|             ->10.47% (12,793,856B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.47% (12,793,856B) 0x109470: main (task1.cpp:32)
+|                 
+->00.33% (408,048B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 27    129,952,216      115,106,680      109,079,469     6,027,211            0
+ 28    134,682,400      110,376,496      104,597,846     5,778,650            0
+94.76% (104,597,846B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.05% (46,409,574B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.05% (46,409,574B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.05% (46,409,574B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.05% (46,409,574B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.05% (46,409,574B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.05% (46,409,574B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.05% (46,409,574B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.05% (46,409,574B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.88% (46,228,992B) 0x109434: allocate (new_allocator.h:151)
+| ->41.88% (46,228,992B) 0x109434: allocate (allocator.h:198)
+|   ->41.88% (46,228,992B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.88% (46,228,992B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.88% (46,228,992B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.88% (46,228,992B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.88% (46,228,992B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.88% (46,228,992B) 0x109434: vector (stl_vector.h:571)
+|               ->41.88% (46,228,992B) 0x109434: main (task1.cpp:32)
+|                 
+->10.47% (11,556,352B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.47% (11,556,352B) 0x109D17: allocate (allocator.h:198)
+|   ->10.47% (11,556,352B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.47% (11,556,352B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.47% (11,556,352B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.47% (11,556,352B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.47% (11,556,352B) 0x109470: push (stl_queue.h:291)
+|             ->10.47% (11,556,352B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.47% (11,556,352B) 0x109470: main (task1.cpp:32)
+|                 
+->00.37% (402,928B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 29    141,777,928      103,280,968       97,875,155     5,405,813            0
+ 30    145,398,912       99,659,984       94,444,441     5,215,543            0
+ 31    149,019,872       96,039,024       91,013,728     5,025,296            0
+94.77% (91,013,728B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.02% (40,359,280B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.02% (40,359,280B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.02% (40,359,280B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.02% (40,359,280B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.02% (40,359,280B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.02% (40,359,280B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.02% (40,359,280B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.02% (40,359,280B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.86% (40,201,984B) 0x109434: allocate (new_allocator.h:151)
+| ->41.86% (40,201,984B) 0x109434: allocate (allocator.h:198)
+|   ->41.86% (40,201,984B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.86% (40,201,984B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.86% (40,201,984B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.86% (40,201,984B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.86% (40,201,984B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.86% (40,201,984B) 0x109434: vector (stl_vector.h:571)
+|               ->41.86% (40,201,984B) 0x109434: main (task1.cpp:32)
+|                 
+->10.46% (10,050,048B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.46% (10,050,048B) 0x109D17: allocate (allocator.h:198)
+|   ->10.46% (10,050,048B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.46% (10,050,048B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.46% (10,050,048B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.46% (10,050,048B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.46% (10,050,048B) 0x109470: push (stl_queue.h:291)
+|             ->10.46% (10,050,048B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.46% (10,050,048B) 0x109470: main (task1.cpp:32)
+|                 
+->00.42% (402,416B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 32    152,640,856       92,418,040       87,583,014     4,835,026            0
+ 33    158,072,328       86,986,568       82,436,943     4,549,625            0
+94.77% (82,436,943B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->42.01% (36,538,975B) 0x1093A0: allocate (new_allocator.h:151)
+| ->42.01% (36,538,975B) 0x1093A0: allocate (allocator.h:198)
+|   ->42.01% (36,538,975B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->42.01% (36,538,975B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->42.01% (36,538,975B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->42.01% (36,538,975B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->42.01% (36,538,975B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->42.01% (36,538,975B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.84% (36,396,800B) 0x109434: allocate (new_allocator.h:151)
+| ->41.84% (36,396,800B) 0x109434: allocate (allocator.h:198)
+|   ->41.84% (36,396,800B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.84% (36,396,800B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.84% (36,396,800B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.84% (36,396,800B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.84% (36,396,800B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.84% (36,396,800B) 0x109434: vector (stl_vector.h:571)
+|               ->41.84% (36,396,800B) 0x109434: main (task1.cpp:32)
+|                 
+->10.46% (9,099,264B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.46% (9,099,264B) 0x109D17: allocate (allocator.h:198)
+|   ->10.46% (9,099,264B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.46% (9,099,264B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.46% (9,099,264B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.46% (9,099,264B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.46% (9,099,264B) 0x109470: push (stl_queue.h:291)
+|             ->10.46% (9,099,264B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.46% (9,099,264B) 0x109470: main (task1.cpp:32)
+|                 
+->00.46% (401,904B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 34    163,504,064       81,554,832       77,290,616     4,264,216            0
+ 35    167,125,048       77,933,848       73,859,902     4,073,946            0
+94.77% (73,859,902B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->41.98% (32,718,670B) 0x1093A0: allocate (new_allocator.h:151)
+| ->41.98% (32,718,670B) 0x1093A0: allocate (allocator.h:198)
+|   ->41.98% (32,718,670B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->41.98% (32,718,670B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->41.98% (32,718,670B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->41.98% (32,718,670B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->41.98% (32,718,670B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->41.98% (32,718,670B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.82% (32,591,360B) 0x109434: allocate (new_allocator.h:151)
+| ->41.82% (32,591,360B) 0x109434: allocate (allocator.h:198)
+|   ->41.82% (32,591,360B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.82% (32,591,360B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.82% (32,591,360B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.82% (32,591,360B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.82% (32,591,360B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.82% (32,591,360B) 0x109434: vector (stl_vector.h:571)
+|               ->41.82% (32,591,360B) 0x109434: main (task1.cpp:32)
+|                 
+->10.45% (8,147,968B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.45% (8,147,968B) 0x109D17: allocate (allocator.h:198)
+|   ->10.45% (8,147,968B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.45% (8,147,968B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.45% (8,147,968B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.45% (8,147,968B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.45% (8,147,968B) 0x109470: push (stl_queue.h:291)
+|             ->10.45% (8,147,968B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.45% (8,147,968B) 0x109470: main (task1.cpp:32)
+|                 
+->00.52% (401,904B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 36    172,556,504       72,502,392       68,713,832     3,788,560            0
+ 37    176,177,488       68,881,408       65,283,118     3,598,290            0
+94.78% (65,283,118B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->41.95% (28,898,622B) 0x1093A0: allocate (new_allocator.h:151)
+| ->41.95% (28,898,622B) 0x1093A0: allocate (allocator.h:198)
+|   ->41.95% (28,898,622B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->41.95% (28,898,622B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->41.95% (28,898,622B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->41.95% (28,898,622B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->41.95% (28,898,622B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->41.95% (28,898,622B) 0x1093A0: main (task1.cpp:32)
+|               
+->41.79% (28,785,920B) 0x109434: allocate (new_allocator.h:151)
+| ->41.79% (28,785,920B) 0x109434: allocate (allocator.h:198)
+|   ->41.79% (28,785,920B) 0x109434: allocate (alloc_traits.h:482)
+|     ->41.79% (28,785,920B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->41.79% (28,785,920B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->41.79% (28,785,920B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->41.79% (28,785,920B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->41.79% (28,785,920B) 0x109434: vector (stl_vector.h:571)
+|               ->41.79% (28,785,920B) 0x109434: main (task1.cpp:32)
+|                 
+->10.45% (7,196,672B) 0x109D17: allocate (new_allocator.h:151)
+| ->10.45% (7,196,672B) 0x109D17: allocate (allocator.h:198)
+|   ->10.45% (7,196,672B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->10.45% (7,196,672B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->10.45% (7,196,672B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->10.45% (7,196,672B) 0x109470: push_back (stl_deque.h:1554)
+|           ->10.45% (7,196,672B) 0x109470: push (stl_queue.h:291)
+|             ->10.45% (7,196,672B) 0x109470: enqueue (task1.cpp:16)
+|               ->10.45% (7,196,672B) 0x109470: main (task1.cpp:32)
+|                 
+->00.58% (401,904B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 38    181,608,960       63,449,936       60,137,047     3,312,889            0
+ 39    187,040,696       58,018,200       54,990,720     3,027,480            0
+ 40    190,661,680       54,397,216       51,560,006     2,837,210            0
+ 41    196,093,136       48,965,760       46,413,936     2,551,824            0
+ 42    199,714,120       45,344,776       42,983,222     2,361,554            0
+ 43    205,145,592       39,913,304       37,837,151     2,076,153            0
+ 44    210,577,328       34,481,568       32,690,824     1,790,744            0
+ 45    214,198,312       30,860,584       29,260,110     1,600,474            0
+ 46    219,629,768       25,429,128       24,114,040     1,315,088            0
+ 47    223,250,752       21,808,144       20,683,326     1,124,818            0
+ 48    228,682,224       16,376,672       15,537,255       839,417            0
+ 49    232,303,208       12,755,688       12,106,541       649,147            0
+ 50    235,121,664        9,937,232        9,436,185       501,047            0
+ 51    237,940,112        7,118,784        6,765,829       352,955            0
+ 52    240,758,568        4,300,328        4,095,473       204,855            0
+ 53    243,577,016        1,481,880        1,425,117        56,763            0
+96.17% (1,425,117B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->30.75% (455,661B) 0x1093A0: allocate (new_allocator.h:151)
+| ->30.75% (455,661B) 0x1093A0: allocate (allocator.h:198)
+|   ->30.75% (455,661B) 0x1093A0: allocate (alloc_traits.h:482)
+|     ->30.75% (455,661B) 0x1093A0: _S_allocate (basic_string.h:126)
+|       ->30.75% (455,661B) 0x1093A0: _M_create (basic_string.tcc:159)
+|         ->30.75% (455,661B) 0x1093A0: _M_construct (basic_string.tcc:262)
+|           ->30.75% (455,661B) 0x1093A0: basic_string<> (basic_string.h:666)
+|             ->30.75% (455,661B) 0x1093A0: main (task1.cpp:32)
+|               
+->30.63% (453,888B) 0x109434: allocate (new_allocator.h:151)
+| ->30.63% (453,888B) 0x109434: allocate (allocator.h:198)
+|   ->30.63% (453,888B) 0x109434: allocate (alloc_traits.h:482)
+|     ->30.63% (453,888B) 0x109434: _M_allocate (stl_vector.h:381)
+|       ->30.63% (453,888B) 0x109434: _M_allocate (stl_vector.h:378)
+|         ->30.63% (453,888B) 0x109434: _M_create_storage (stl_vector.h:398)
+|           ->30.63% (453,888B) 0x109434: _Vector_base (stl_vector.h:335)
+|             ->30.63% (453,888B) 0x109434: vector (stl_vector.h:571)
+|               ->30.63% (453,888B) 0x109434: main (task1.cpp:32)
+|                 
+->22.11% (327,664B) 0x109E0F: allocate (new_allocator.h:151)
+| ->22.11% (327,664B) 0x109E0F: allocate (allocator.h:198)
+|   ->22.11% (327,664B) 0x109E0F: allocate (alloc_traits.h:482)
+|     ->22.11% (327,664B) 0x109E0F: _M_allocate_map (stl_deque.h:597)
+|       ->22.11% (327,664B) 0x109E0F: _M_reallocate_map (deque.tcc:959)
+|         ->22.11% (327,664B) 0x109E0F: _M_reserve_map_at_back (stl_deque.h:2172)
+|           ->22.11% (327,664B) 0x109E0F: _M_reserve_map_at_back (stl_deque.h:2168)
+|             ->22.11% (327,664B) 0x109E0F: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:496)
+|               ->22.11% (327,664B) 0x109470: push_back (stl_deque.h:1554)
+|                 ->22.11% (327,664B) 0x109470: push (stl_queue.h:291)
+|                   ->22.11% (327,664B) 0x109470: enqueue (task1.cpp:16)
+|                     ->22.11% (327,664B) 0x109470: main (task1.cpp:32)
+|                       
+->07.70% (114,176B) 0x109D17: allocate (new_allocator.h:151)
+| ->07.70% (114,176B) 0x109D17: allocate (allocator.h:198)
+|   ->07.70% (114,176B) 0x109D17: allocate (alloc_traits.h:482)
+|     ->07.70% (114,176B) 0x109D17: _M_allocate_node (stl_deque.h:583)
+|       ->07.70% (114,176B) 0x109D17: void std::deque<TelemetryEvent, std::allocator<TelemetryEvent> >::_M_push_back_aux<TelemetryEvent>(TelemetryEvent&&) (deque.tcc:497)
+|         ->07.70% (114,176B) 0x109470: push_back (stl_deque.h:1554)
+|           ->07.70% (114,176B) 0x109470: push (stl_queue.h:291)
+|             ->07.70% (114,176B) 0x109470: enqueue (task1.cpp:16)
+|               ->07.70% (114,176B) 0x109470: main (task1.cpp:32)
+|                 
+->04.98% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->04.98% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->04.98% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->04.98% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->04.98% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.00% (0B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 54    246,395,824          403,232          403,016           216            0
+ 55    249,214,592          402,688          402,496           192            0
+ 56    252,033,504          403,232          403,016           216            0

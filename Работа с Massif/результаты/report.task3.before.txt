@@ -1,0 +1,301 @@
+--------------------------------------------------------------------------------
+Command:            reports/task3.before
+Massif arguments:   --time-unit=B --detailed-freq=5 --massif-out-file=reports/massif.task3.before
+ms_print arguments: reports/massif.task3.before
+--------------------------------------------------------------------------------
+
+
+    MB
+500.1^                                    ##                                  
+     |                                  @@#                                   
+     |                                 :@ # ::                                
+     |                               :::@ # :::                               
+     |                              ::::@ # :::@@:                            
+     |                           :@@::::@ # :::@ ::                           
+     |                         :::@ ::::@ # :::@ ::::                         
+     |                        ::::@ ::::@ # :::@ ::::@                        
+     |                     ::@::::@ ::::@ # :::@ ::::@:::                     
+     |                    :: @::::@ ::::@ # :::@ ::::@: :::                   
+     |                  :::: @::::@ ::::@ # :::@ ::::@: :::@                  
+     |                :::::: @::::@ ::::@ # :::@ ::::@: :::@::                
+     |               :: :::: @::::@ ::::@ # :::@ ::::@: :::@::::              
+     |             @@:: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :             
+     |           ::@ :: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :::           
+     |         ::::@ :: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :: ::         
+     |       ::: ::@ :: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :: :::::      
+     |     @@: : ::@ :: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :: ::: :@     
+     |    :@ : : ::@ :: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :: ::: :@::   
+     |  :::@ : : ::@ :: :::: @::::@ ::::@ # :::@ ::::@: :::@::: :: ::: :@:::  
+   0 +----------------------------------------------------------------------->MB
+     0                                                                   996.2
+
+Number of snapshots: 57
+ Detailed snapshots: [1, 4, 9, 16, 21, 26, 27 (peak), 31, 36, 41, 51, 56]
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1     16,852,736       16,852,496       16,852,072           424            0
+100.00% (16,852,072B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.56% (16,777,600B) 0x109399: allocate (new_allocator.h:151)
+| ->99.56% (16,777,600B) 0x109399: allocate (allocator.h:198)
+|   ->99.56% (16,777,600B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.56% (16,777,600B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.56% (16,777,600B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.56% (16,777,600B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.56% (16,777,600B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.56% (16,777,600B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.56% (16,777,600B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.56% (16,777,600B) 0x109399: main (task3.cpp:32)
+|                   
+->00.44% (74,472B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  2     35,729,296       35,728,560       35,727,688           872            0
+  3     66,141,800       66,140,088       66,138,528         1,560            0
+  4     82,920,296       82,918,584       82,916,640         1,944            0
+100.00% (82,916,640B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.90% (82,839,400B) 0x109399: allocate (new_allocator.h:151)
+| ->99.90% (82,839,400B) 0x109399: allocate (allocator.h:198)
+|   ->99.90% (82,839,400B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.90% (82,839,400B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.90% (82,839,400B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.90% (82,839,400B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.90% (82,839,400B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.90% (82,839,400B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.90% (82,839,400B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.90% (82,839,400B) 0x109399: main (task3.cpp:32)
+|                   
+->00.09% (77,240B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  5    113,331,320      113,329,608      113,326,968         2,640            0
+  6    136,404,896      136,401,120      136,397,944         3,176            0
+  7    161,572,640      161,568,864      161,565,112         3,752            0
+  8    178,351,096      178,347,320      178,343,192         4,128            0
+  9    199,324,216      199,320,440      199,315,832         4,608            0
+100.00% (199,315,832B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.96% (199,234,000B) 0x109399: allocate (new_allocator.h:151)
+| ->99.96% (199,234,000B) 0x109399: allocate (allocator.h:198)
+|   ->99.96% (199,234,000B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.96% (199,234,000B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.96% (199,234,000B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.96% (199,234,000B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.96% (199,234,000B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.96% (199,234,000B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.96% (199,234,000B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.96% (199,234,000B) 0x109399: main (task3.cpp:32)
+|                   
+->00.04% (81,832B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 10    220,297,336      220,293,560      220,288,472         5,088            0
+ 11    241,270,456      241,266,680      241,261,112         5,568            0
+ 12    262,243,576      262,239,800      262,233,752         6,048            0
+ 13    280,077,184      280,069,264      280,062,800         6,464            0
+ 14    301,050,304      301,042,384      301,035,440         6,944            0
+ 15    317,828,800      317,820,880      317,813,552         7,328            0
+ 16    334,607,296      334,599,376      334,591,664         7,712            0
+100.00% (334,591,664B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.97% (334,503,400B) 0x109399: allocate (new_allocator.h:151)
+| ->99.97% (334,503,400B) 0x109399: allocate (allocator.h:198)
+|   ->99.97% (334,503,400B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.97% (334,503,400B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.97% (334,503,400B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.97% (334,503,400B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.97% (334,503,400B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.97% (334,503,400B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.97% (334,503,400B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.97% (334,503,400B) 0x109399: main (task3.cpp:32)
+|                   
+->00.03% (88,264B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 17    351,385,792      351,377,872      351,369,776         8,096            0
+ 18    368,164,288      368,156,368      368,147,888         8,480            0
+ 19    384,942,784      384,934,864      384,926,000         8,864            0
+ 20    401,721,280      401,713,360      401,704,112         9,248            0
+ 21    418,499,776      418,491,856      418,482,224         9,632            0
+100.00% (418,482,224B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.98% (418,391,400B) 0x109399: allocate (new_allocator.h:151)
+| ->99.98% (418,391,400B) 0x109399: allocate (allocator.h:198)
+|   ->99.98% (418,391,400B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.98% (418,391,400B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.98% (418,391,400B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.98% (418,391,400B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.98% (418,391,400B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.98% (418,391,400B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.98% (418,391,400B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.98% (418,391,400B) 0x109399: main (task3.cpp:32)
+|                   
+->00.02% (90,824B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 22    435,278,272      435,270,352      435,260,336        10,016            0
+ 23    452,056,768      452,048,848      452,038,448        10,400            0
+ 24    468,835,264      468,827,344      468,816,560        10,784            0
+ 25    485,613,760      485,605,840      485,594,672        11,168            0
+ 26    502,392,256      502,384,336      502,372,784        11,552            0
+100.00% (502,372,784B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.98% (502,279,400B) 0x109399: allocate (new_allocator.h:151)
+| ->99.98% (502,279,400B) 0x109399: allocate (allocator.h:198)
+|   ->99.98% (502,279,400B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.98% (502,279,400B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.98% (502,279,400B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.98% (502,279,400B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.98% (502,279,400B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.98% (502,279,400B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.98% (502,279,400B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.98% (502,279,400B) 0x109399: main (task3.cpp:32)
+|                   
+->00.02% (93,384B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 27    524,418,136      524,410,216      524,398,152        12,064            0
+100.00% (524,398,152B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.98% (524,300,000B) 0x109399: allocate (new_allocator.h:151)
+| ->99.98% (524,300,000B) 0x109399: allocate (allocator.h:198)
+|   ->99.98% (524,300,000B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.98% (524,300,000B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.98% (524,300,000B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.98% (524,300,000B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.98% (524,300,000B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.98% (524,300,000B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.98% (524,300,000B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.98% (524,300,000B) 0x109399: main (task3.cpp:32)
+|                   
+->00.02% (98,152B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 28    557,975,088      490,853,264      490,841,960        11,304            0
+ 29    574,753,584      474,074,768      474,063,848        10,920            0
+ 30    591,532,080      457,296,272      457,285,736        10,536            0
+ 31    608,310,576      440,517,776      440,507,624        10,152            0
+100.00% (440,507,624B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.98% (440,412,000B) 0x109399: allocate (new_allocator.h:151)
+| ->99.98% (440,412,000B) 0x109399: allocate (allocator.h:198)
+|   ->99.98% (440,412,000B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.98% (440,412,000B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.98% (440,412,000B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.98% (440,412,000B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.98% (440,412,000B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.98% (440,412,000B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.98% (440,412,000B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.98% (440,412,000B) 0x109399: main (task3.cpp:32)
+|                   
+->00.02% (95,624B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 32    625,089,072      423,739,280      423,729,512         9,768            0
+ 33    641,867,568      406,960,784      406,951,400         9,384            0
+ 34    658,646,064      390,182,288      390,173,288         9,000            0
+ 35    675,424,560      373,403,792      373,395,176         8,616            0
+ 36    692,203,056      356,625,296      356,617,064         8,232            0
+100.00% (356,617,064B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.97% (356,524,000B) 0x109399: allocate (new_allocator.h:151)
+| ->99.97% (356,524,000B) 0x109399: allocate (allocator.h:198)
+|   ->99.97% (356,524,000B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.97% (356,524,000B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.97% (356,524,000B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.97% (356,524,000B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.97% (356,524,000B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.97% (356,524,000B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.97% (356,524,000B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.97% (356,524,000B) 0x109399: main (task3.cpp:32)
+|                   
+->00.03% (93,064B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 37    708,981,552      339,846,800      339,838,952         7,848            0
+ 38    725,760,048      323,068,304      323,060,840         7,464            0
+ 39    742,538,544      306,289,808      306,282,728         7,080            0
+ 40    759,317,040      289,511,312      289,504,616         6,696            0
+ 41    776,095,536      272,732,816      272,726,504         6,312            0
+100.00% (272,726,504B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.96% (272,636,000B) 0x109399: allocate (new_allocator.h:151)
+| ->99.96% (272,636,000B) 0x109399: allocate (allocator.h:198)
+|   ->99.96% (272,636,000B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.96% (272,636,000B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.96% (272,636,000B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.96% (272,636,000B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.96% (272,636,000B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.96% (272,636,000B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.96% (272,636,000B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.96% (272,636,000B) 0x109399: main (task3.cpp:32)
+|                   
+->00.03% (90,504B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 42    792,874,032      255,954,320      255,948,392         5,928            0
+ 43    809,652,528      239,175,824      239,170,280         5,544            0
+ 44    826,431,024      222,397,328      222,392,168         5,160            0
+ 45    843,209,520      205,618,832      205,614,056         4,776            0
+ 46    868,377,280      180,451,072      180,446,888         4,184            0
+ 47    893,545,040      155,283,312      155,279,720         3,592            0
+ 48    910,323,536      138,504,816      138,501,608         3,208            0
+ 49    927,102,032      121,726,320      121,723,496         2,824            0
+ 50    943,880,528      104,947,824      104,945,384         2,440            0
+ 51    960,659,024       88,169,328       88,167,272         2,056            0
+100.00% (88,167,272B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->99.90% (88,082,400B) 0x109399: allocate (new_allocator.h:151)
+| ->99.90% (88,082,400B) 0x109399: allocate (allocator.h:198)
+|   ->99.90% (88,082,400B) 0x109399: allocate (alloc_traits.h:482)
+|     ->99.90% (88,082,400B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->99.90% (88,082,400B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->99.90% (88,082,400B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->99.90% (88,082,400B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->99.90% (88,082,400B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->99.90% (88,082,400B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->99.90% (88,082,400B) 0x109399: main (task3.cpp:32)
+|                   
+->00.10% (84,872B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 52    977,437,520       71,390,832       71,389,160         1,672            0
+ 53    994,216,016       54,612,336       54,611,048         1,288            0
+ 54  1,010,994,512       37,833,840       37,832,936           904            0
+ 55  1,027,773,008       21,055,344       21,054,824           520            0
+ 56  1,044,551,504        4,276,848        4,276,712           136            0
+100.00% (4,276,712B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->98.07% (4,194,400B) 0x109399: allocate (new_allocator.h:151)
+| ->98.07% (4,194,400B) 0x109399: allocate (allocator.h:198)
+|   ->98.07% (4,194,400B) 0x109399: allocate (alloc_traits.h:482)
+|     ->98.07% (4,194,400B) 0x109399: __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<RasterTile, std::allocator<void>, (__gnu_cxx::_Lock_policy)2> > > (allocated_ptr.h:98)
+|       ->98.07% (4,194,400B) 0x109399: __shared_count<RasterTile, std::allocator<void> > (shared_ptr_base.h:969)
+|         ->98.07% (4,194,400B) 0x109399: __shared_ptr<std::allocator<void> > (shared_ptr_base.h:1712)
+|           ->98.07% (4,194,400B) 0x109399: shared_ptr<std::allocator<void> > (shared_ptr.h:464)
+|             ->98.07% (4,194,400B) 0x109399: make_shared<RasterTile> (shared_ptr.h:1010)
+|               ->98.07% (4,194,400B) 0x109399: acquire_tile (task3.cpp:22)
+|                 ->98.07% (4,194,400B) 0x109399: main (task3.cpp:32)
+|                   
+->01.72% (73,728B) 0x491B38E: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33)
+| ->01.72% (73,728B) 0x400571E: call_init.part.0 (dl-init.c:74)
+|   ->01.72% (73,728B) 0x4005823: call_init (dl-init.c:120)
+|     ->01.72% (73,728B) 0x4005823: _dl_init (dl-init.c:121)
+|       ->01.72% (73,728B) 0x401F58F: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+|         
+->00.20% (8,584B) in 1+ places, all below ms_print's threshold (01.00%)
+

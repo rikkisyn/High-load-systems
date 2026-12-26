@@ -1,0 +1,412 @@
+--------------------------------------------------------------------------------
+Command:            reports/task2.before
+Massif arguments:   --time-unit=B --detailed-freq=5 --massif-out-file=reports/massif.task2.before
+ms_print arguments: reports/massif.task2.before
+--------------------------------------------------------------------------------
+
+
+    MB
+201.4^                  #::::@::::@:::::@@:::@::::@::::@::::                  
+     |                  #::: @::::@: :::@ : :@::::@::::@::::@                 
+     |                 @#::: @::::@: :::@ : :@::::@::::@::::@:                
+     |                :@#::: @::::@: :::@ : :@::::@::::@::::@::               
+     |                :@#::: @::::@: :::@ : :@::::@::::@::::@:::              
+     |              :::@#::: @::::@: :::@ : :@::::@::::@::::@::::             
+     |             :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@            
+     |             :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:           
+     |           :::: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@::          
+     |           : :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::         
+     |          @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::         
+     |        @@@: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@        
+     |        @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@:       
+     |      ::@ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@::      
+     |      : @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@:::     
+     |    ::: @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@::::    
+     |    : : @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@::::@   
+     |   :: : @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@::::@:  
+     |   :: : @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@::::@:: 
+     | :::: : @ @: :: :@#::: @::::@: :::@ : :@::::@::::@::::@::::@:::@::::@:::
+   0 +----------------------------------------------------------------------->MB
+     0                                                                   789.5
+
+Number of snapshots: 64
+ Detailed snapshots: [5, 6, 11, 12 (peak), 16, 21, 26, 29, 34, 39, 44, 49, 54, 59]
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  0              0                0                0             0            0
+  1     20,192,168       20,110,056       19,973,442       136,614            0
+  2     36,878,392       36,704,632       36,455,938       248,694            0
+  3     55,534,416       55,196,256       54,825,962       370,294            0
+  4     76,073,368       75,714,744       75,210,439       504,305            0
+  5     98,443,280       97,752,576       97,105,363       647,213            0
+99.34% (97,105,363B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.19% (95,009,515B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.19% (95,009,515B) 0x10A949: allocate (allocator.h:198)
+|   ->97.19% (95,009,515B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.19% (95,009,515B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.19% (95,009,515B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.19% (95,009,515B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.19% (95,009,515B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.19% (95,009,515B) 0x10A234: append (basic_string.h:1488)
+|               ->97.19% (95,009,515B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.19% (95,009,515B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.14% (2,095,848B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  6    116,037,528      115,346,824      114,584,906       761,918            0
+99.34% (114,584,906B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.23% (112,148,154B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.23% (112,148,154B) 0x10A949: allocate (allocator.h:198)
+|   ->97.23% (112,148,154B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.23% (112,148,154B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.23% (112,148,154B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.23% (112,148,154B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.23% (112,148,154B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.23% (112,148,154B) 0x10A234: append (basic_string.h:1488)
+|               ->97.23% (112,148,154B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.23% (112,148,154B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.11% (2,436,752B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+  7    137,340,872      136,609,224      135,708,239       900,985            0
+  8    152,558,808      151,827,160      150,826,735     1,000,425            0
+  9    167,776,744      167,045,096      165,945,231     1,099,865            0
+ 10    184,513,488      183,109,120      181,906,530     1,202,590            0
+ 11    197,829,312      196,424,944      195,135,342     1,289,602            0
+99.34% (195,135,342B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.23% (190,991,646B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.23% (190,991,646B) 0x10A949: allocate (allocator.h:198)
+|   ->97.23% (190,991,646B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.23% (190,991,646B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.23% (190,991,646B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.23% (190,991,646B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.23% (190,991,646B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.23% (190,991,646B) 0x10A234: append (basic_string.h:1488)
+|               ->97.23% (190,991,646B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.23% (190,991,646B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.11% (4,143,696B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 12    212,630,704      211,226,336      209,840,011     1,386,325            0
+99.34% (209,840,011B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,995B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,995B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,995B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,995B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,995B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,995B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,995B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,995B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,995B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,995B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 13    227,858,224      211,226,336      209,840,014     1,386,322            0
+ 14    238,265,344      211,226,336      209,840,014     1,386,322            0
+ 15    251,465,824      211,226,336      209,840,014     1,386,322            0
+ 16    264,666,304      211,226,336      209,840,014     1,386,322            0
+99.34% (209,840,014B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,998B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,998B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,998B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,998B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,998B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,998B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,998B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,998B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,998B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,998B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 17    277,866,784      211,226,336      209,840,014     1,386,322            0
+ 18    291,067,264      211,226,336      209,840,014     1,386,322            0
+ 19    304,267,744      211,226,336      209,840,015     1,386,321            0
+ 20    317,468,224      211,226,336      209,840,015     1,386,321            0
+ 21    330,668,704      211,226,336      209,840,015     1,386,321            0
+99.34% (209,840,015B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,999B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,999B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,999B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,999B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,999B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,999B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,999B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,999B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,999B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,999B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 22    343,869,184      211,226,336      209,840,015     1,386,321            0
+ 23    357,069,664      211,226,336      209,840,015     1,386,321            0
+ 24    370,270,144      211,226,336      209,840,015     1,386,321            0
+ 25    383,470,624      211,226,336      209,840,015     1,386,321            0
+ 26    396,671,104      211,226,336      209,840,015     1,386,321            0
+99.34% (209,840,015B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,999B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,999B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,999B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,999B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,999B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,999B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,999B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,999B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,999B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,999B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 27    419,512,384      211,226,336      209,840,015     1,386,321            0
+ 28    442,353,664      211,226,336      209,840,015     1,386,321            0
+ 29    453,774,304      211,226,336      209,840,015     1,386,321            0
+99.34% (209,840,015B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,999B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,999B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,999B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,999B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,999B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,999B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,999B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,999B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,999B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,999B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 30    465,194,944      211,226,336      209,840,015     1,386,321            0
+ 31    476,615,584      211,226,336      209,840,015     1,386,321            0
+ 32    488,036,224      211,226,336      209,840,015     1,386,321            0
+ 33    499,456,864      211,226,336      209,840,015     1,386,321            0
+ 34    510,877,504      211,226,336      209,840,015     1,386,321            0
+99.34% (209,840,015B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,999B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,999B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,999B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,999B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,999B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,999B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,999B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,999B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,999B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,999B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 35    522,298,144      211,226,336      209,840,015     1,386,321            0
+ 36    533,718,784      211,226,336      209,840,015     1,386,321            0
+ 37    545,139,424      211,226,336      209,840,015     1,386,321            0
+ 38    556,560,064      211,226,336      209,840,015     1,386,321            0
+ 39    567,980,704      211,226,336      209,840,015     1,386,321            0
+99.34% (209,840,015B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (205,442,999B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (205,442,999B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (205,442,999B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (205,442,999B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (205,442,999B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (205,442,999B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (205,442,999B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (205,442,999B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (205,442,999B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (205,442,999B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.08% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 40    579,401,344      211,226,336      209,840,015     1,386,321            0
+ 41    590,821,984      211,226,336      209,840,015     1,386,321            0
+ 42    602,242,624      211,226,336      209,840,015     1,386,321            0
+ 43    613,663,264      211,226,336      209,840,015     1,386,321            0
+ 44    625,083,904      210,764,896      209,380,113     1,384,783            0
+99.34% (209,380,113B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->97.26% (204,983,097B) 0x10A949: allocate (new_allocator.h:151)
+| ->97.26% (204,983,097B) 0x10A949: allocate (allocator.h:198)
+|   ->97.26% (204,983,097B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->97.26% (204,983,097B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->97.26% (204,983,097B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->97.26% (204,983,097B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->97.26% (204,983,097B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->97.26% (204,983,097B) 0x10A234: append (basic_string.h:1488)
+|               ->97.26% (204,983,097B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->97.26% (204,983,097B) 0x10957E: main (task2.cpp:35)
+|                   
+->02.09% (4,397,016B) in 7 places, all below massif's threshold (1.00%)
+  
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 45    636,504,544      199,344,256      197,993,610     1,350,646            0
+ 46    647,925,184      187,923,616      186,606,234     1,317,382            0
+ 47    659,345,824      176,502,976      175,218,858     1,284,118            0
+ 48    670,766,464      165,082,336      163,830,267     1,252,069            0
+ 49    682,187,104      153,661,696      152,440,119     1,221,577            0
+99.21% (152,440,119B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->96.34% (148,043,103B) 0x10A949: allocate (new_allocator.h:151)
+| ->96.34% (148,043,103B) 0x10A949: allocate (allocator.h:198)
+|   ->96.34% (148,043,103B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->96.34% (148,043,103B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->96.34% (148,043,103B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->96.34% (148,043,103B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->96.34% (148,043,103B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->96.34% (148,043,103B) 0x10A234: append (basic_string.h:1488)
+|               ->96.34% (148,043,103B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->96.34% (148,043,103B) 0x10957E: main (task2.cpp:35)
+|                   
+->01.30% (2,000,000B) 0x10AC59: allocate (new_allocator.h:151)
+| ->01.30% (2,000,000B) 0x10AC59: allocate (allocator.h:198)
+|   ->01.30% (2,000,000B) 0x10AC59: allocate (alloc_traits.h:482)
+|     ->01.30% (2,000,000B) 0x10AC59: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<const std::basic_string_view<char, std::char_traits<char> >&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->01.30% (2,000,000B) 0x10AC59: _Scoped_node<const std::piecewise_construct_t&, std::tuple<const std::basic_string_view<char, std::char_traits<char> >&>, std::tuple<> > (hashtable.h:307)
+|         ->01.30% (2,000,000B) 0x10AC59: std::__detail::_Map_base<std::basic_string_view<char, std::char_traits<char> >, std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long>, std::allocator<std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long> >, std::__detail::_Select1st, std::equal_to<std::basic_string_view<char, std::char_traits<char> > >, std::hash<std::basic_string_view<char, std::char_traits<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::basic_string_view<char, std::char_traits<char> > const&) (hashtable_policy.h:818)
+|           ->01.30% (2,000,000B) 0x10974C: operator[] (unordered_map.h:987)
+|             ->01.30% (2,000,000B) 0x10974C: process_record (task2.cpp:25)
+|               ->01.30% (2,000,000B) 0x10974C: main (task2.cpp:35)
+|                 
+->01.04% (1,600,000B) 0x1097F6: allocate (new_allocator.h:151)
+| ->01.04% (1,600,000B) 0x1097F6: allocate (allocator.h:198)
+|   ->01.04% (1,600,000B) 0x1097F6: allocate (alloc_traits.h:482)
+|     ->01.04% (1,600,000B) 0x1097F6: _M_allocate_node (stl_deque.h:583)
+|       ->01.04% (1,600,000B) 0x1097F6: _M_push_back_aux<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (deque.tcc:497)
+|         ->01.04% (1,600,000B) 0x1097F6: emplace_back<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (deque.tcc:176)
+|           ->01.04% (1,600,000B) 0x1097F6: push_back (stl_deque.h:1554)
+|             ->01.04% (1,600,000B) 0x1097F6: process_record (task2.cpp:23)
+|               ->01.04% (1,600,000B) 0x1097F6: main (task2.cpp:35)
+|                 
+->00.52% (797,016B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 50    692,594,224      143,254,576      142,060,785     1,193,791            0
+ 51    703,001,344      132,847,456      131,681,451     1,166,005            0
+ 52    713,408,464      122,440,336      121,302,117     1,138,219            0
+ 53    723,815,584      112,033,216      110,922,783     1,110,433            0
+ 54    734,222,704      101,626,096      100,543,449     1,082,647            0
+98.93% (100,543,449B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->94.61% (96,146,433B) 0x10A949: allocate (new_allocator.h:151)
+| ->94.61% (96,146,433B) 0x10A949: allocate (allocator.h:198)
+|   ->94.61% (96,146,433B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->94.61% (96,146,433B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->94.61% (96,146,433B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->94.61% (96,146,433B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->94.61% (96,146,433B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->94.61% (96,146,433B) 0x10A234: append (basic_string.h:1488)
+|               ->94.61% (96,146,433B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->94.61% (96,146,433B) 0x10957E: main (task2.cpp:35)
+|                   
+->01.97% (2,000,000B) 0x10AC59: allocate (new_allocator.h:151)
+| ->01.97% (2,000,000B) 0x10AC59: allocate (allocator.h:198)
+|   ->01.97% (2,000,000B) 0x10AC59: allocate (alloc_traits.h:482)
+|     ->01.97% (2,000,000B) 0x10AC59: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<const std::basic_string_view<char, std::char_traits<char> >&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->01.97% (2,000,000B) 0x10AC59: _Scoped_node<const std::piecewise_construct_t&, std::tuple<const std::basic_string_view<char, std::char_traits<char> >&>, std::tuple<> > (hashtable.h:307)
+|         ->01.97% (2,000,000B) 0x10AC59: std::__detail::_Map_base<std::basic_string_view<char, std::char_traits<char> >, std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long>, std::allocator<std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long> >, std::__detail::_Select1st, std::equal_to<std::basic_string_view<char, std::char_traits<char> > >, std::hash<std::basic_string_view<char, std::char_traits<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::basic_string_view<char, std::char_traits<char> > const&) (hashtable_policy.h:818)
+|           ->01.97% (2,000,000B) 0x10974C: operator[] (unordered_map.h:987)
+|             ->01.97% (2,000,000B) 0x10974C: process_record (task2.cpp:25)
+|               ->01.97% (2,000,000B) 0x10974C: main (task2.cpp:35)
+|                 
+->01.57% (1,600,000B) 0x1097F6: allocate (new_allocator.h:151)
+| ->01.57% (1,600,000B) 0x1097F6: allocate (allocator.h:198)
+|   ->01.57% (1,600,000B) 0x1097F6: allocate (alloc_traits.h:482)
+|     ->01.57% (1,600,000B) 0x1097F6: _M_allocate_node (stl_deque.h:583)
+|       ->01.57% (1,600,000B) 0x1097F6: _M_push_back_aux<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (deque.tcc:497)
+|         ->01.57% (1,600,000B) 0x1097F6: emplace_back<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (deque.tcc:176)
+|           ->01.57% (1,600,000B) 0x1097F6: push_back (stl_deque.h:1554)
+|             ->01.57% (1,600,000B) 0x1097F6: process_record (task2.cpp:23)
+|               ->01.57% (1,600,000B) 0x1097F6: main (task2.cpp:35)
+|                 
+->00.78% (797,016B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 55    744,629,824       91,218,976       90,164,115     1,054,861            0
+ 56    755,036,944       80,811,856       79,784,781     1,027,075            0
+ 57    765,444,064       70,404,736       69,405,447       999,289            0
+ 58    775,851,184       59,997,616       59,026,113       971,503            0
+ 59    786,258,304       49,590,496       48,646,779       943,717            0
+98.10% (48,646,779B) (heap allocation functions) malloc/new/new[], --alloc-fns, etc.
+->89.23% (44,249,763B) 0x10A949: allocate (new_allocator.h:151)
+| ->89.23% (44,249,763B) 0x10A949: allocate (allocator.h:198)
+|   ->89.23% (44,249,763B) 0x10A949: allocate (alloc_traits.h:482)
+|     ->89.23% (44,249,763B) 0x10A949: _S_allocate (basic_string.h:126)
+|       ->89.23% (44,249,763B) 0x10A949: _M_create (basic_string.tcc:159)
+|         ->89.23% (44,249,763B) 0x10A949: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (basic_string.tcc:332)
+|           ->89.23% (44,249,763B) 0x10A234: _M_replace_aux (basic_string.tcc:468)
+|             ->89.23% (44,249,763B) 0x10A234: append (basic_string.h:1488)
+|               ->89.23% (44,249,763B) 0x10A234: receive_raw_syslog[abi:cxx11](int) (task2.cpp:8)
+|                 ->89.23% (44,249,763B) 0x10957E: main (task2.cpp:35)
+|                   
+->04.03% (2,000,000B) 0x10AC59: allocate (new_allocator.h:151)
+| ->04.03% (2,000,000B) 0x10AC59: allocate (allocator.h:198)
+|   ->04.03% (2,000,000B) 0x10AC59: allocate (alloc_traits.h:482)
+|     ->04.03% (2,000,000B) 0x10AC59: _M_allocate_node<const std::piecewise_construct_t&, std::tuple<const std::basic_string_view<char, std::char_traits<char> >&>, std::tuple<> > (hashtable_policy.h:1990)
+|       ->04.03% (2,000,000B) 0x10AC59: _Scoped_node<const std::piecewise_construct_t&, std::tuple<const std::basic_string_view<char, std::char_traits<char> >&>, std::tuple<> > (hashtable.h:307)
+|         ->04.03% (2,000,000B) 0x10AC59: std::__detail::_Map_base<std::basic_string_view<char, std::char_traits<char> >, std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long>, std::allocator<std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long> >, std::__detail::_Select1st, std::equal_to<std::basic_string_view<char, std::char_traits<char> > >, std::hash<std::basic_string_view<char, std::char_traits<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::basic_string_view<char, std::char_traits<char> > const&) (hashtable_policy.h:818)
+|           ->04.03% (2,000,000B) 0x10974C: operator[] (unordered_map.h:987)
+|             ->04.03% (2,000,000B) 0x10974C: process_record (task2.cpp:25)
+|               ->04.03% (2,000,000B) 0x10974C: main (task2.cpp:35)
+|                 
+->03.23% (1,600,000B) 0x1097F6: allocate (new_allocator.h:151)
+| ->03.23% (1,600,000B) 0x1097F6: allocate (allocator.h:198)
+|   ->03.23% (1,600,000B) 0x1097F6: allocate (alloc_traits.h:482)
+|     ->03.23% (1,600,000B) 0x1097F6: _M_allocate_node (stl_deque.h:583)
+|       ->03.23% (1,600,000B) 0x1097F6: _M_push_back_aux<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (deque.tcc:497)
+|         ->03.23% (1,600,000B) 0x1097F6: emplace_back<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (deque.tcc:176)
+|           ->03.23% (1,600,000B) 0x1097F6: push_back (stl_deque.h:1554)
+|             ->03.23% (1,600,000B) 0x1097F6: process_record (task2.cpp:23)
+|               ->03.23% (1,600,000B) 0x1097F6: main (task2.cpp:35)
+|                 
+->01.37% (681,832B) 0x10AAAE: allocate (new_allocator.h:151)
+| ->01.37% (681,832B) 0x10AAAE: allocate (allocator.h:198)
+|   ->01.37% (681,832B) 0x10AAAE: allocate (alloc_traits.h:482)
+|     ->01.37% (681,832B) 0x10AAAE: _M_allocate_buckets (hashtable_policy.h:2044)
+|       ->01.37% (681,832B) 0x10AAAE: _M_allocate_buckets (hashtable.h:442)
+|         ->01.37% (681,832B) 0x10AAAE: _M_rehash_aux (hashtable.h:2586)
+|           ->01.37% (681,832B) 0x10AAAE: std::_Hashtable<std::basic_string_view<char, std::char_traits<char> >, std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long>, std::allocator<std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long> >, std::__detail::_Select1st, std::equal_to<std::basic_string_view<char, std::char_traits<char> > >, std::hash<std::basic_string_view<char, std::char_traits<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2565)
+|             ->01.37% (681,832B) 0x10ACD3: _M_insert_unique_node (hashtable.h:2179)
+|               ->01.37% (681,832B) 0x10ACD3: std::__detail::_Map_base<std::basic_string_view<char, std::char_traits<char> >, std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long>, std::allocator<std::pair<std::basic_string_view<char, std::char_traits<char> > const, unsigned long> >, std::__detail::_Select1st, std::equal_to<std::basic_string_view<char, std::char_traits<char> > >, std::hash<std::basic_string_view<char, std::char_traits<char> > >, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<true, false, true>, true>::operator[](std::basic_string_view<char, std::char_traits<char> > const&) (hashtable_policy.h:825)
+|                 ->01.37% (681,832B) 0x10974C: operator[] (unordered_map.h:987)
+|                   ->01.37% (681,832B) 0x10974C: process_record (task2.cpp:25)
+|                     ->01.37% (681,832B) 0x10974C: main (task2.cpp:35)
+|                       
+->00.23% (115,184B) in 1+ places, all below ms_print's threshold (01.00%)
+
+--------------------------------------------------------------------------------
+  n        time(B)         total(B)   useful-heap(B) extra-heap(B)    stacks(B)
+--------------------------------------------------------------------------------
+ 60    796,665,424       39,183,376       38,267,445       915,931            0
+ 61    807,072,544       28,776,256       27,888,111       888,145            0
+ 62    817,479,664       18,369,136       17,508,777       860,359            0
+ 63    827,886,784        7,962,016        7,129,443       832,573            0
