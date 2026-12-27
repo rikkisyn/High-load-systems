@@ -149,8 +149,10 @@ size_t aggregate(const FastNode *n)
 int main()
 {
   using Clock = std::chrono::steady_clock;
-  auto ms = [](auto a, auto b)
-  { return std::chrono::duration<double, std::milli>(b - a).count(); };
+  auto ms = [](auto a, auto b) 
+  { 
+    return std::chrono::duration<double, std::milli>(b - a).count(); 
+  };
 
   size_t sum_heap = 0;
   auto t0 = Clock::now();
